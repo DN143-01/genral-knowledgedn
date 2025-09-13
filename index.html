@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>General Knowledge Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    h2 {
+      color: #333;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question h3 {
+      margin: 0 0 10px 0;
+    }
+    .question label {
+      display: block;
+      margin-bottom: 5px;
+    }
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>General Knowledge Quiz</h2>
+
+  <form id="quizForm">
+
+    <!-- Question 1 -->
+    <div class="question">
+      <h3>1. What is the capital of France?</h3>
+      <label><input type="radio" name="q1" value="0"> Berlin</label>
+      <label><input type="radio" name="q1" value="1"> Paris</label>
+      <label><input type="radio" name="q1" value="0"> Madrid</label>
+      <label><input type="radio" name="q1" value="0"> Rome</label>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question">
+      <h3>2. Who wrote 'Hamlet'?</h3>
+      <label><input type="radio" name="q2" value="1"> William Shakespeare</label>
+      <label><input type="radio" name="q2" value="0"> Charles Dickens</label>
+      <label><input type="radio" name="q2" value="0"> Mark Twain</label>
+      <label><input type="radio" name="q2" value="0"> Leo Tolstoy</label>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question">
+      <h3>3. Which planet is known as the Red Planet?</h3>
+      <label><input type="radio" name="q3" value="0"> Venus</label>
+      <label><input type="radio" name="q3" value="1"> Mars</label>
+      <label><input type="radio" name="q3" value="0"> Jupiter</label>
+      <label><input type="radio" name="q3" value="0"> Saturn</label>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question">
+      <h3>4. Which is the largest ocean on Earth?</h3>
+      <label><input type="radio" name="q4" value="1"> Pacific Ocean</label>
+      <label><input type="radio" name="q4" value="0"> Atlantic Ocean</label>
+      <label><input type="radio" name="q4" value="0"> Indian Ocean</label>
+      <label><input type="radio" name="q4" value="0"> Arctic Ocean</label>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="question">
+      <h3>5. What is the smallest prime number?</h3>
+      <label><input type="radio" name="q5" value="0"> 1</label>
+      <label><input type="radio" name="q5" value="1"> 2</label>
+      <label><input type="radio" name="q5" value="0"> 3</label>
+      <label><input type="radio" name="q5" value="0"> 0</label>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="question">
+      <h3>6. Who painted the Mona Lisa?</h3>
+      <label><input type="radio" name="q6" value="1"> Leonardo da Vinci</label>
+      <label><input type="radio" name="q6" value="0"> Michelangelo</label>
+      <label><input type="radio" name="q6" value="0"> Picasso</label>
+      <label><input type="radio" name="q6" value="0"> Rembrandt</label>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="question">
+      <h3>7. What is the boiling point of water?</h3>
+      <label><input type="radio" name="q7" value="1"> 100°C</label>
+      <label><input type="radio" name="q7" value="0"> 90°C</label>
+      <label><input type="radio" name="q7" value="0"> 80°C</label>
+      <label><input type="radio" name="q7" value="0"> 120°C</label>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="question">
+      <h3>8. Which country gifted the Statue of Liberty to the USA?</h3>
+      <label><input type="radio" name="q8" value="1"> France</label>
+      <label><input type="radio" name="q8" value="0"> England</label>
+      <label><input type="radio" name="q8" value="0"> Germany</label>
+      <label><input type="radio" name="q8" value="0"> Canada</label>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="question">
+      <h3>9. What is the hardest natural substance on Earth?</h3>
+      <label><input type="radio" name="q9" value="1"> Diamond</label>
+      <label><input type="radio" name="q9" value="0"> Gold</label>
+      <label><input type="radio" name="q9" value="0"> Iron</label>
+      <label><input type="radio" name="q9" value="0"> Quartz</label>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="question">
+      <h3>10. What is the currency of Japan?</h3>
+      <label><input type="radio" name="q10" value="0"> Won</label>
+      <label><input type="radio" name="q10" value="1"> Yen</label>
+      <label><input type="radio" name="q10" value="0"> Dollar</label>
+      <label><input type="radio" name="q10" value="0"> Yuan</label>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+    <div id="result"></div>
+  </form>
+
+  <script>
+    function checkAnswers() {
+      let score = 0;
+      for (let i = 1; i <= 10; i++) {
+        const question = document.querySelector('input[name="q' + i + '"]:checked');
+        if (question && question.value === "1") {
+          score++;
+        }
+      }
+      document.getElementById("result").innerText = "You scored " + score + " out of 10.";
+    }
+  </script>
+
+</body>
+</html>
+ee
